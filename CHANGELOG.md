@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.7](https://github.com/StackOneHQ/defender-py/compare/stackone-defender-v0.9.6...stackone-defender-v0.9.7) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** bump click to 8.3.3 and filelock to 4.3.0 ([#85](https://github.com/StackOneHQ/defender-py/issues/85)) ([dccace4](https://github.com/StackOneHQ/defender-py/commit/dccace41cf64ba68a677e126641937dd08ec1984))
+
 ## [0.9.6](https://github.com/StackOneHQ/defender-py/compare/stackone-defender-v0.9.5...stackone-defender-v0.9.6) (2026-11-18)
 
 
